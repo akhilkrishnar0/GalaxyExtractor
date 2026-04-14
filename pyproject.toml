@@ -1,0 +1,11 @@
+[build-system]
+requires=["setuptools"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="GalaxyExtractor"
+version="0.2.0"
+dependencies=["numpy","scipy","astropy","photutils","matplotlib"]
+
+[project.scripts]
+astrogalclean="GalaxyExtractor.cli:main"
